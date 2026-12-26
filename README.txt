@@ -1,0 +1,1 @@
+SPACE BLAST 3D website\n\nBefore publishing, replace YOUR DEVELOPER NAME and YOUR-EMAIL@example.com in index.html. When your APK is ready, replace the notify link with the APK download URL or Google Play listing. Upload this folder to Netlify Drop or publish it with GitHub Pages.\n
